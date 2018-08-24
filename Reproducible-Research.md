@@ -1,5 +1,3 @@
-Reproducible Research
-
 When coding we want to be able to re-run analyses and have a clear and consistent record of what exactly was done with our data. Comes in very handy when writing papers and when asked to change the analyses!
 
 So thought I would start to build a Wiki on various aspects of reproducible data science. Starting with some advice from @JennyBryan on using project-based workflows.
