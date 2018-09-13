@@ -9,3 +9,5 @@ Mick Watson - https://twitter.com/BioMickWatson
 Jennifer Polk - https://twitter.com/FromPhDtoLife
 
 Trey Ideker - https://twitter.com/TreyIdeker
+
+Thomas Lin Pedersen - https://twitter.com/thomasp85
