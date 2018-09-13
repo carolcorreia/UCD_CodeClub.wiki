@@ -3,3 +3,5 @@
 [TutorialsPoint](https://www.tutorialspoint.com/r/index.htm)
 
 [StackOverflow](https://stackoverflow.com/questions/tagged/r)
+
+[R-bloggers](https://www.r-bloggers.com/)
