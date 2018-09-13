@@ -1,5 +1,5 @@
 Jenny Brian - https://twitter.com/JennyBryan
 
-Mara Averick - https://twitter.com/dataandme
+Mara Averick - https://twitter.com/dataandme 
 
-Trey Ideker - https://twitter.com/TreyIdeker
+Hugh Kearns https://twitter.com/ithinkwellHugh - postgrad life advice, imposter syndrome
