@@ -5,3 +5,5 @@
 [StackOverflow](https://stackoverflow.com/questions/tagged/r)
 
 [R-bloggers](https://www.r-bloggers.com/)
+
+[Rstudio community](https://community.rstudio.com/)
